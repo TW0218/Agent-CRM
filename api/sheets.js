@@ -8,6 +8,9 @@ const GID_MAP = {
   '2026-9': '1913650470',  // 2026October
   '2026-10': '90627940',   // 2026November
   '2026-11': '1061467606', // 2026December
+  '2027-0': '1075466860',  // 2027January
+  '2027-1': '2082398948',  // 2027February
+  '2027-2': '1874551815',  // 2027March
 };
 
 export default async function handler(req, res) {
